@@ -1,0 +1,33 @@
+/* 2. CSS Syntax */
+/* selector { 
+    property: value;
+}*/
+/* Universal Selector */
+* {
+    margin: 0;
+}
+
+/* 1. Element tag Selector */
+h1 {
+  color: blueviolet;
+}
+p {
+  background-color: darkblue;
+  color: whitesmoke;
+}
+/* 2. Class Selector */
+.btn {
+  background-color: crimson;
+  color: aliceblue;
+  padding: 6px 18px;
+  border-radius: 4px;
+}
+/* 3. ID selector */
+#home {
+  color: blueviolet;
+}
+/* 4. Attribute Selector */
+[disabled] {
+  color: fuchsia;
+  background-color: dodgerblue;
+}

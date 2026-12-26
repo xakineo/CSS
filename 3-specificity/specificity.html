@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Specificity в CSS</title>
+    <link rel="stylesheet" href="./specificity.css" />
+  </head>
+  <body>
+    <h1>Specificity (Специфичность)</h1>
+
+    <!-- 1. Тег против Класса -->
+    <p class="text">1. Тег p vs класс .text → победит класс (зелёный)</p>
+
+    <!-- 2. Класс против ID -->
+    <p class="text" id="special">
+      2. Класс .text vs ID #special → победит ID (синий)
+    </p>
+
+    <!-- 3. ID против Inline-стиля -->
+    <p class="text" id="special" style="color: orange">
+      3. ID #special vs inline style → победит inline (оранжевый)
+    </p>
+
+    <!-- 4. !important перебивает всё -->
+    <p class="important-text" id="special" style="color: orange">
+      4. !important → перебивает даже inline и ID (красный)
+    </p>
+
+    <!-- 5. Одинаковый вес -->
+    <p class="first second">
+      5. Два класса .first и .second → победит тот, кто ниже в CSS (фиолетовый)
+    </p>
+  </body>
+</html>

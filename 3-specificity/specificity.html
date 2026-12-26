@@ -31,5 +31,31 @@
     <p class="first second">
       5. Два класса .first и .second → победит тот, кто ниже в CSS (фиолетовый)
     </p>
+
+    <!-- 6. Несколько классов (Multiple classes) -->
+    <p class="box active">
+      6. Multiple classes (.box.active) → два класса сильнее одного .box
+      (бирюзовый)
+    </p>
+
+    <!-- 7. Комбинированный селектор (Combined selectors) -->
+    <div class="wrapper">
+      <p class="combo">
+        7. Combined selector (.wrapper .combo) → сильнее простого .combo
+        (розовый)
+      </p>
+    </div>
+
+    <!-- 8. Атрибут и псевдокласс (= вес класса) -->
+    <p class="attr-demo" title="hello">
+      8. Атрибут [title] + тег p → сильнее простого класса .attr-demo
+      (коричневый)
+    </p>
+    <button class="hover-btn">
+      9. Наведи мышку (:hover добавляет +10 к весу)
+    </button>
+
+    <!-- 10. Универсальный селектор * (вес 0) -->
+    <p>10. Универсальный селектор * (вес 0) → слабее даже обычного тега p</p>
   </body>
 </html>
